@@ -8529,13 +8529,13 @@
               }
             },
             "required": [
-              "parameters",
-              "type"
+              "parameters"
             ],
             "type": "object"
           }
         },
         "required": [
+          "bodyAsString",
           "contentTypeFromMessage",
           "headers",
           "mediaType"
@@ -22422,7 +22422,7 @@
     "/aws/ha/working-environments/parse-license-file": {
       "post": {
         "description": "Parses an uploaded cloud license file.",
-        "operationId": "parseLicenseFile_2",
+        "operationId": "parseLicenseFile_3",
         "parameters": [
           {
             "in": "header",
@@ -22461,7 +22461,7 @@
     "/aws/ha/working-environments/sync-subscription": {
       "post": {
         "description": "Manually triggers subscription synchronization for all Cloud Volumes ONTAP systems.",
-        "operationId": "syncVsaWorkingEnvironmentsSubscription_2",
+        "operationId": "syncVsaWorkingEnvironmentsSubscription_3",
         "responses": {
           "default": {
             "content": {
@@ -22478,7 +22478,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}": {
       "delete": {
         "description": "Deletes an existing Cloud Volumes ONTAP system, including all cloud resources created for the system (unless the localDelete flag is set to true).",
-        "operationId": "deleteVsaWorkingEnvironment_2",
+        "operationId": "deleteVsaWorkingEnvironment_3",
         "parameters": [
           {
             "in": "path",
@@ -22557,7 +22557,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/activate-fpolicy": {
       "put": {
         "description": "Activates the FPolicy for ransomware files.",
-        "operationId": "activateFpolicy_2",
+        "operationId": "activateFpolicy_3",
         "parameters": [
           {
             "in": "path",
@@ -22584,7 +22584,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/activate-snapshot-policy": {
       "put": {
         "description": "Activates snapshot policy assignment for all unprotected read/write volumes.",
-        "operationId": "activateSnapshotPolicy_2",
+        "operationId": "activateSnapshotPolicy_3",
         "parameters": [
           {
             "in": "path",
@@ -22611,7 +22611,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/byol-to-capacity": {
       "put": {
         "description": "Updates a bring-your-own-license (BYOL) license to a capacity-based license for an existing Cloud Volumes ONTAP system.",
-        "operationId": "byolToCapacity_2",
+        "operationId": "byolToCapacity_3",
         "parameters": [
           {
             "in": "path",
@@ -22651,7 +22651,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/change-serial": {
       "post": {
         "description": "Updates the serial number of a Cloud Volumes ONTAP system.",
-        "operationId": "changeSerialNumber_2",
+        "operationId": "changeSerialNumber_3",
         "parameters": [
           {
             "in": "path",
@@ -22687,7 +22687,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/change-tier-level": {
       "post": {
         "description": "Updates the tier level.",
-        "operationId": "changeTierLevel_2",
+        "operationId": "changeTierLevel_3",
         "parameters": [
           {
             "in": "path",
@@ -22723,7 +22723,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/cifs": {
       "get": {
         "description": "Retrieves the CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "cifsConfiguration_3",
+        "operationId": "cifsConfiguration_4",
         "parameters": [
           {
             "in": "path",
@@ -22770,7 +22770,7 @@
       },
       "post": {
         "description": "Sets up a new CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_5",
+        "operationId": "setupCifsConfiguration_7",
         "parameters": [
           {
             "in": "path",
@@ -22837,7 +22837,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/cost-and-usage": {
       "get": {
         "description": "Retrieves the system cost and usage.",
-        "operationId": "workingEnvironmentCostAndUsage_2",
+        "operationId": "workingEnvironmentCostAndUsage_3",
         "parameters": [
           {
             "in": "path",
@@ -22882,7 +22882,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/create-request-parameters": {
       "get": {
         "description": "Retrieves the action parameters used in the create request for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "createRequestParameters_2",
+        "operationId": "createRequestParameters_3",
         "parameters": [
           {
             "in": "path",
@@ -22913,7 +22913,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/delete-cifs": {
       "post": {
         "description": "Deletes the CIFS configuration of an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_6",
+        "operationId": "setupCifsConfiguration_8",
         "parameters": [
           {
             "in": "path",
@@ -22949,7 +22949,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/disable-fpolicy": {
       "put": {
         "description": "Disables the FPolicy for ransomware files.",
-        "operationId": "disableFpolicy_2",
+        "operationId": "disableFpolicy_3",
         "parameters": [
           {
             "in": "path",
@@ -22976,7 +22976,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/enable-capacity-tiering": {
       "post": {
         "description": "Enables capacity tiering.",
-        "operationId": "enableCapacityTiering_2",
+        "operationId": "enableCapacityTiering_3",
         "parameters": [
           {
             "in": "path",
@@ -23012,7 +23012,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/enable-worm": {
       "put": {
         "description": "Enables SnapLock for an existing Cloud Volumes ONTAP system.",
-        "operationId": "enableWorm_2",
+        "operationId": "enableWorm_3",
         "parameters": [
           {
             "in": "path",
@@ -23048,7 +23048,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/extra-capacity-licenses": {
       "get": {
         "description": "Retrieves extra capacity licenses for Cloud Volumes ONTAP.",
-        "operationId": "getExtraCapacityLicenses_2",
+        "operationId": "getExtraCapacityLicenses_3",
         "parameters": [
           {
             "in": "path",
@@ -23091,7 +23091,7 @@
       },
       "post": {
         "description": "Registers an extra capacity license.",
-        "operationId": "uploadExtraCapacityLicenses_2",
+        "operationId": "uploadExtraCapacityLicenses_3",
         "parameters": [
           {
             "in": "path",
@@ -23125,7 +23125,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license.",
-        "operationId": "updateExtraCapacityLicenses_2",
+        "operationId": "updateExtraCapacityLicenses_3",
         "parameters": [
           {
             "in": "path",
@@ -23161,7 +23161,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/extra-capacity-serials": {
       "delete": {
         "description": "Deletes extra capacity licenses by serial numbers.",
-        "operationId": "deleteExtraCapacityLicenses_2",
+        "operationId": "deleteExtraCapacityLicenses_3",
         "parameters": [
           {
             "in": "path",
@@ -23195,7 +23195,7 @@
       },
       "post": {
         "description": "Registers an extra capacity serial number.",
-        "operationId": "uploadExtraCapacitySerials_2",
+        "operationId": "uploadExtraCapacitySerials_3",
         "parameters": [
           {
             "in": "path",
@@ -23229,7 +23229,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license serial number.",
-        "operationId": "updateExtraCapacitySerials_2",
+        "operationId": "updateExtraCapacitySerials_3",
         "parameters": [
           {
             "in": "path",
@@ -23265,7 +23265,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/fpolicy": {
       "delete": {
         "description": "Deletes the FPolicy for ransomware files.",
-        "operationId": "deleteFpolicy_2",
+        "operationId": "deleteFpolicy_3",
         "parameters": [
           {
             "in": "path",
@@ -23292,7 +23292,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/license-instance-type": {
       "get": {
         "description": "Retrieves all license types and their associated instance types for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "licenseAndInstanceTypes_2",
+        "operationId": "licenseAndInstanceTypes_3",
         "parameters": [
           {
             "in": "path",
@@ -23332,7 +23332,7 @@
       },
       "put": {
         "description": "Sets the instance type of a specific Cloud Volumes ONTAP system.",
-        "operationId": "changeLicenseAndInstanceType_2",
+        "operationId": "changeLicenseAndInstanceType_3",
         "parameters": [
           {
             "in": "path",
@@ -23368,7 +23368,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/networkOptimization": {
       "put": {
         "description": "Modifies the network port broadcast domain MTU of the Cloud Volumes ONTAP system.",
-        "operationId": "changeNetworkOptimizationLevel_2",
+        "operationId": "changeNetworkOptimizationLevel_3",
         "parameters": [
           {
             "in": "path",
@@ -23404,7 +23404,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/ntp": {
       "post": {
         "description": "Sets up an NTP server.",
-        "operationId": "setupNtpServer_2",
+        "operationId": "setupNtpServer_3",
         "parameters": [
           {
             "in": "path",
@@ -23440,7 +23440,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/occm-provided-upgrade-versions": {
       "get": {
         "description": "Retrieves a list of versions to which this Cloud Volumes ONTAP system can be upgraded.",
-        "operationId": "occmProvidedCloudOntapUpgradeVersions_2",
+        "operationId": "occmProvidedCloudOntapUpgradeVersions_3",
         "parameters": [
           {
             "in": "path",
@@ -23482,7 +23482,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/offbox": {
       "put": {
         "description": "Activates an off-box configuration.",
-        "operationId": "activateOntapConfiguration_2",
+        "operationId": "activateOntapConfiguration_3",
         "parameters": [
           {
             "in": "path",
@@ -23509,7 +23509,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/ontap-available-images": {
       "get": {
         "description": "Retrieves images already installed on the Cloud Volumes ONTAP system.",
-        "operationId": "ontapAvailableImages_2",
+        "operationId": "ontapAvailableImages_3",
         "parameters": [
           {
             "in": "path",
@@ -23551,7 +23551,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/ontap-saving": {
       "get": {
         "description": "Retrieves system ONTAP savings.",
-        "operationId": "workingEnvironmentOntapSaving_2",
+        "operationId": "workingEnvironmentOntapSaving_3",
         "parameters": [
           {
             "in": "path",
@@ -23618,7 +23618,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/schedules": {
       "get": {
         "description": "Lists the start/stop schedules for Cloud Volumes ONTAP.",
-        "operationId": "getSchedules_2",
+        "operationId": "getSchedules_3",
         "parameters": [
           {
             "in": "path",
@@ -23658,7 +23658,7 @@
       },
       "put": {
         "description": "Sets schedules for Cloud Volumes ONTAP.",
-        "operationId": "setSchedules_2",
+        "operationId": "setSchedules_3",
         "parameters": [
           {
             "in": "path",
@@ -23694,7 +23694,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/set-password": {
       "put": {
         "description": "Sets the cluster password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "setPassword_2",
+        "operationId": "setPassword_3",
         "parameters": [
           {
             "in": "path",
@@ -23737,7 +23737,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/snapshot-policy": {
       "post": {
         "description": "Creates a snapshot policy.",
-        "operationId": "createSnapshotPolicy_2",
+        "operationId": "createSnapshotPolicy_3",
         "parameters": [
           {
             "in": "path",
@@ -23773,7 +23773,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/start": {
       "post": {
         "description": "Starts a specific Cloud Volumes ONTAP instance.",
-        "operationId": "startVsa_2",
+        "operationId": "startVsa_3",
         "parameters": [
           {
             "in": "path",
@@ -23800,7 +23800,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/stop": {
       "post": {
         "description": "Stops a specific Cloud Volumes ONTAP instance.",
-        "operationId": "stopVsa_2",
+        "operationId": "stopVsa_3",
         "parameters": [
           {
             "in": "path",
@@ -23835,7 +23835,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/support-registration": {
       "get": {
         "description": "Retrieves the support registration status of a Cloud Volumes ONTAP system.",
-        "operationId": "status_2",
+        "operationId": "status_3",
         "parameters": [
           {
             "in": "path",
@@ -23864,7 +23864,7 @@
       },
       "post": {
         "description": "Registers a Cloud Volumes ONTAP system with NetApp.",
-        "operationId": "registerSupport_2",
+        "operationId": "registerSupport_3",
         "parameters": [
           {
             "in": "path",
@@ -23902,7 +23902,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/svm": {
       "put": {
         "description": "Modifies the SVM name of the Cloud Volumes ONTAP system.",
-        "operationId": "changeSvmName_2",
+        "operationId": "changeSvmName_3",
         "parameters": [
           {
             "in": "path",
@@ -23938,7 +23938,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/update-credentials": {
       "put": {
         "description": "Updates the NetApp Console password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "updatePassword_2",
+        "operationId": "updatePassword_3",
         "parameters": [
           {
             "in": "path",
@@ -23974,7 +23974,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/update-eligibility": {
       "get": {
         "description": "Retrieves the eligibility support status of a Cloud Volumes ONTAP system. Valid values are NSS_NOT_VALID, NOT_REGISTERED, IPA_PROBLEM, VALID, NSS_NOT_EXISTS, LICENSE_EXPIRED.",
-        "operationId": "occmUpgradeEligibilityChecks_2",
+        "operationId": "occmUpgradeEligibilityChecks_3",
         "parameters": [
           {
             "in": "path",
@@ -24005,7 +24005,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/update-image": {
       "post": {
         "description": "Performs a complete image update operation on the single node of the specified Cloud Volumes ONTAP system.",
-        "operationId": "updateSystemImage_2",
+        "operationId": "updateSystemImage_3",
         "parameters": [
           {
             "in": "path",
@@ -24068,7 +24068,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/upload-license-file": {
       "post": {
         "description": "Uploads a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFile_2",
+        "operationId": "uploadLicenseFile_3",
         "parameters": [
           {
             "in": "path",
@@ -24111,7 +24111,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/upload-licenses": {
       "post": {
         "description": "Uploads the content of a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFileContent_2",
+        "operationId": "uploadLicenseFileContent_3",
         "parameters": [
           {
             "in": "path",
@@ -24147,7 +24147,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/user-tags": {
       "get": {
         "description": "Retrieves the editable tags for the cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "userTags_2",
+        "operationId": "userTags_3",
         "parameters": [
           {
             "in": "path",
@@ -24176,7 +24176,7 @@
       },
       "put": {
         "description": "Modifies the user tags for cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "modifyUserTags_2",
+        "operationId": "modifyUserTags_3",
         "parameters": [
           {
             "in": "path",
@@ -24212,7 +24212,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/validate-byol-to-capacity": {
       "get": {
         "description": "Validates the prerequisites for converting an existing Cloud Volumes ONTAP system.",
-        "operationId": "preValidateByolToCapacity_2",
+        "operationId": "preValidateByolToCapacity_3",
         "parameters": [
           {
             "in": "path",
@@ -24243,7 +24243,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/vscan-file-op": {
       "put": {
         "description": "Updates the default Vscan file operation profile. Profiles on existing CIFS shares will change only on writes-only mode.",
-        "operationId": "updateVscanFileOperation_2",
+        "operationId": "updateVscanFileOperation_3",
         "parameters": [
           {
             "in": "path",
@@ -24279,7 +24279,7 @@
     "/aws/ha/working-environments/{workingEnvironmentId}/writing-speed": {
       "put": {
         "description": "Sets the writing speed for Cloud Volumes ONTAP.",
-        "operationId": "modifyWritingSpeed_2",
+        "operationId": "modifyWritingSpeed_3",
         "parameters": [
           {
             "in": "path",
@@ -26543,7 +26543,7 @@
     "/azure/ha/working-environments/parse-license-file": {
       "post": {
         "description": "Parses an uploaded cloud license file.",
-        "operationId": "parseLicenseFile",
+        "operationId": "parseLicenseFile_1",
         "parameters": [
           {
             "in": "header",
@@ -26627,7 +26627,7 @@
     "/azure/ha/working-environments/sync-subscription": {
       "post": {
         "description": "Manually triggers subscription synchronization for all Cloud Volumes ONTAP systems.",
-        "operationId": "syncVsaWorkingEnvironmentsSubscription",
+        "operationId": "syncVsaWorkingEnvironmentsSubscription_1",
         "responses": {
           "default": {
             "content": {
@@ -26644,7 +26644,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}": {
       "delete": {
         "description": "Deletes an existing Cloud Volumes ONTAP system, including all cloud resources created for the system (unless the localDelete flag is set to true).",
-        "operationId": "deleteVsaWorkingEnvironment",
+        "operationId": "deleteVsaWorkingEnvironment_1",
         "parameters": [
           {
             "in": "path",
@@ -26723,7 +26723,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/activate-fpolicy": {
       "put": {
         "description": "Activates the FPolicy for ransomware files.",
-        "operationId": "activateFpolicy",
+        "operationId": "activateFpolicy_1",
         "parameters": [
           {
             "in": "path",
@@ -26750,7 +26750,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/activate-snapshot-policy": {
       "put": {
         "description": "Activates snapshot policy assignment for all unprotected read/write volumes.",
-        "operationId": "activateSnapshotPolicy",
+        "operationId": "activateSnapshotPolicy_1",
         "parameters": [
           {
             "in": "path",
@@ -26850,7 +26850,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/byol-to-capacity": {
       "put": {
         "description": "Updates a bring-your-own-license (BYOL) license to a capacity-based license for an existing Cloud Volumes ONTAP system.",
-        "operationId": "byolToCapacity",
+        "operationId": "byolToCapacity_1",
         "parameters": [
           {
             "in": "path",
@@ -26890,7 +26890,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/change-serial": {
       "post": {
         "description": "Updates the serial number of a Cloud Volumes ONTAP system.",
-        "operationId": "changeSerialNumber",
+        "operationId": "changeSerialNumber_1",
         "parameters": [
           {
             "in": "path",
@@ -26926,7 +26926,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/change-tier-level": {
       "post": {
         "description": "Updates the tier level.",
-        "operationId": "changeTierLevel",
+        "operationId": "changeTierLevel_1",
         "parameters": [
           {
             "in": "path",
@@ -26962,7 +26962,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/cifs": {
       "get": {
         "description": "Retrieves the CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "cifsConfiguration",
+        "operationId": "cifsConfiguration_1",
         "parameters": [
           {
             "in": "path",
@@ -27009,7 +27009,7 @@
       },
       "post": {
         "description": "Sets up a new CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration",
+        "operationId": "setupCifsConfiguration_2",
         "parameters": [
           {
             "in": "path",
@@ -27076,7 +27076,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/cost-and-usage": {
       "get": {
         "description": "Retrieves the system cost and usage.",
-        "operationId": "workingEnvironmentCostAndUsage",
+        "operationId": "workingEnvironmentCostAndUsage_1",
         "parameters": [
           {
             "in": "path",
@@ -27121,7 +27121,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/create-request-parameters": {
       "get": {
         "description": "Retrieves the action parameters used in the create request for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "createRequestParameters",
+        "operationId": "createRequestParameters_1",
         "parameters": [
           {
             "in": "path",
@@ -27152,7 +27152,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/delete-cifs": {
       "post": {
         "description": "Deletes the CIFS configuration of an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_1",
+        "operationId": "setupCifsConfiguration_3",
         "parameters": [
           {
             "in": "path",
@@ -27188,7 +27188,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/disable-fpolicy": {
       "put": {
         "description": "Disables the FPolicy for ransomware files.",
-        "operationId": "disableFpolicy",
+        "operationId": "disableFpolicy_1",
         "parameters": [
           {
             "in": "path",
@@ -27215,7 +27215,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/enable-capacity-tiering": {
       "post": {
         "description": "Enables capacity tiering.",
-        "operationId": "enableCapacityTiering",
+        "operationId": "enableCapacityTiering_1",
         "parameters": [
           {
             "in": "path",
@@ -27251,7 +27251,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/enable-worm": {
       "put": {
         "description": "Enables SnapLock for an existing Cloud Volumes ONTAP system.",
-        "operationId": "enableWorm",
+        "operationId": "enableWorm_1",
         "parameters": [
           {
             "in": "path",
@@ -27287,7 +27287,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/extra-capacity-licenses": {
       "get": {
         "description": "Retrieves extra capacity licenses for Cloud Volumes ONTAP.",
-        "operationId": "getExtraCapacityLicenses",
+        "operationId": "getExtraCapacityLicenses_1",
         "parameters": [
           {
             "in": "path",
@@ -27330,7 +27330,7 @@
       },
       "post": {
         "description": "Registers an extra capacity license.",
-        "operationId": "uploadExtraCapacityLicenses",
+        "operationId": "uploadExtraCapacityLicenses_1",
         "parameters": [
           {
             "in": "path",
@@ -27364,7 +27364,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license.",
-        "operationId": "updateExtraCapacityLicenses",
+        "operationId": "updateExtraCapacityLicenses_1",
         "parameters": [
           {
             "in": "path",
@@ -27400,7 +27400,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/extra-capacity-serials": {
       "delete": {
         "description": "Deletes extra capacity licenses by serial numbers.",
-        "operationId": "deleteExtraCapacityLicenses",
+        "operationId": "deleteExtraCapacityLicenses_1",
         "parameters": [
           {
             "in": "path",
@@ -27434,7 +27434,7 @@
       },
       "post": {
         "description": "Registers an extra capacity serial number.",
-        "operationId": "uploadExtraCapacitySerials",
+        "operationId": "uploadExtraCapacitySerials_1",
         "parameters": [
           {
             "in": "path",
@@ -27468,7 +27468,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license serial number.",
-        "operationId": "updateExtraCapacitySerials",
+        "operationId": "updateExtraCapacitySerials_1",
         "parameters": [
           {
             "in": "path",
@@ -27504,7 +27504,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/fpolicy": {
       "delete": {
         "description": "Deletes the FPolicy for ransomware files.",
-        "operationId": "deleteFpolicy",
+        "operationId": "deleteFpolicy_1",
         "parameters": [
           {
             "in": "path",
@@ -27531,7 +27531,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/license-instance-type": {
       "get": {
         "description": "Retrieves all license types and their associated instance types for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "licenseAndInstanceTypes",
+        "operationId": "licenseAndInstanceTypes_1",
         "parameters": [
           {
             "in": "path",
@@ -27571,7 +27571,7 @@
       },
       "put": {
         "description": "Sets the instance type of a specific Cloud Volumes ONTAP system.",
-        "operationId": "changeLicenseAndInstanceType",
+        "operationId": "changeLicenseAndInstanceType_1",
         "parameters": [
           {
             "in": "path",
@@ -27607,7 +27607,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/networkOptimization": {
       "put": {
         "description": "Modifies the network port broadcast domain MTU of the Cloud Volumes ONTAP system.",
-        "operationId": "changeNetworkOptimizationLevel",
+        "operationId": "changeNetworkOptimizationLevel_1",
         "parameters": [
           {
             "in": "path",
@@ -27643,7 +27643,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/ntp": {
       "post": {
         "description": "Sets up an NTP server.",
-        "operationId": "setupNtpServer",
+        "operationId": "setupNtpServer_1",
         "parameters": [
           {
             "in": "path",
@@ -27679,7 +27679,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/occm-provided-upgrade-versions": {
       "get": {
         "description": "Retrieves a list of versions to which this Cloud Volumes ONTAP system can be upgraded.",
-        "operationId": "occmProvidedCloudOntapUpgradeVersions",
+        "operationId": "occmProvidedCloudOntapUpgradeVersions_1",
         "parameters": [
           {
             "in": "path",
@@ -27721,7 +27721,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/offbox": {
       "put": {
         "description": "Activates an off-box configuration.",
-        "operationId": "activateOntapConfiguration",
+        "operationId": "activateOntapConfiguration_1",
         "parameters": [
           {
             "in": "path",
@@ -27748,7 +27748,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/ontap-available-images": {
       "get": {
         "description": "Retrieves images already installed on the Cloud Volumes ONTAP system.",
-        "operationId": "ontapAvailableImages",
+        "operationId": "ontapAvailableImages_1",
         "parameters": [
           {
             "in": "path",
@@ -27790,7 +27790,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/ontap-saving": {
       "get": {
         "description": "Retrieves system ONTAP savings.",
-        "operationId": "workingEnvironmentOntapSaving",
+        "operationId": "workingEnvironmentOntapSaving_1",
         "parameters": [
           {
             "in": "path",
@@ -27985,7 +27985,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/schedules": {
       "get": {
         "description": "Lists the start/stop schedules for Cloud Volumes ONTAP.",
-        "operationId": "getSchedules",
+        "operationId": "getSchedules_1",
         "parameters": [
           {
             "in": "path",
@@ -28025,7 +28025,7 @@
       },
       "put": {
         "description": "Sets schedules for Cloud Volumes ONTAP.",
-        "operationId": "setSchedules",
+        "operationId": "setSchedules_1",
         "parameters": [
           {
             "in": "path",
@@ -28061,7 +28061,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/set-password": {
       "put": {
         "description": "Sets the cluster password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "setPassword",
+        "operationId": "setPassword_1",
         "parameters": [
           {
             "in": "path",
@@ -28104,7 +28104,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/snapshot-policy": {
       "post": {
         "description": "Creates a snapshot policy.",
-        "operationId": "createSnapshotPolicy",
+        "operationId": "createSnapshotPolicy_1",
         "parameters": [
           {
             "in": "path",
@@ -28140,7 +28140,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/start": {
       "post": {
         "description": "Starts a specific Cloud Volumes ONTAP instance.",
-        "operationId": "startVsa",
+        "operationId": "startVsa_1",
         "parameters": [
           {
             "in": "path",
@@ -28167,7 +28167,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/stop": {
       "post": {
         "description": "Stops a specific Cloud Volumes ONTAP instance.",
-        "operationId": "stopVsa",
+        "operationId": "stopVsa_1",
         "parameters": [
           {
             "in": "path",
@@ -28202,7 +28202,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/support-registration": {
       "get": {
         "description": "Retrieves the support registration status of a Cloud Volumes ONTAP system.",
-        "operationId": "status",
+        "operationId": "status_1",
         "parameters": [
           {
             "in": "path",
@@ -28231,7 +28231,7 @@
       },
       "post": {
         "description": "Registers a Cloud Volumes ONTAP system with NetApp.",
-        "operationId": "registerSupport",
+        "operationId": "registerSupport_1",
         "parameters": [
           {
             "in": "path",
@@ -28303,7 +28303,7 @@
       },
       "put": {
         "description": "Modifies the SVM name of the Cloud Volumes ONTAP system.",
-        "operationId": "changeSvmName",
+        "operationId": "changeSvmName_1",
         "parameters": [
           {
             "in": "path",
@@ -28374,7 +28374,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/update-credentials": {
       "put": {
         "description": "Updates the NetApp Console password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "updatePassword",
+        "operationId": "updatePassword_1",
         "parameters": [
           {
             "in": "path",
@@ -28410,7 +28410,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/update-eligibility": {
       "get": {
         "description": "Retrieves the eligibility support status of a Cloud Volumes ONTAP system. Valid values are NSS_NOT_VALID, NOT_REGISTERED, IPA_PROBLEM, VALID, NSS_NOT_EXISTS, LICENSE_EXPIRED.",
-        "operationId": "occmUpgradeEligibilityChecks",
+        "operationId": "occmUpgradeEligibilityChecks_1",
         "parameters": [
           {
             "in": "path",
@@ -28441,7 +28441,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/update-image": {
       "post": {
         "description": "Performs a complete image update operation on the single node of the specified Cloud Volumes ONTAP system.",
-        "operationId": "updateSystemImage",
+        "operationId": "updateSystemImage_1",
         "parameters": [
           {
             "in": "path",
@@ -28477,7 +28477,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/upload-license-file": {
       "post": {
         "description": "Uploads a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFile",
+        "operationId": "uploadLicenseFile_1",
         "parameters": [
           {
             "in": "path",
@@ -28520,7 +28520,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/upload-licenses": {
       "post": {
         "description": "Uploads the content of a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFileContent",
+        "operationId": "uploadLicenseFileContent_1",
         "parameters": [
           {
             "in": "path",
@@ -28556,7 +28556,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/user-tags": {
       "get": {
         "description": "Retrieves the editable tags for the cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "userTags",
+        "operationId": "userTags_1",
         "parameters": [
           {
             "in": "path",
@@ -28585,7 +28585,7 @@
       },
       "put": {
         "description": "Modifies the user tags for cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "modifyUserTags",
+        "operationId": "modifyUserTags_1",
         "parameters": [
           {
             "in": "path",
@@ -28621,7 +28621,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/validate-byol-to-capacity": {
       "get": {
         "description": "Validates the prerequisites for converting an existing Cloud Volumes ONTAP system.",
-        "operationId": "preValidateByolToCapacity",
+        "operationId": "preValidateByolToCapacity_1",
         "parameters": [
           {
             "in": "path",
@@ -28652,7 +28652,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/vscan-file-op": {
       "put": {
         "description": "Updates the default Vscan file operation profile. Profiles on existing CIFS shares will change only on writes-only mode.",
-        "operationId": "updateVscanFileOperation",
+        "operationId": "updateVscanFileOperation_1",
         "parameters": [
           {
             "in": "path",
@@ -28688,7 +28688,7 @@
     "/azure/ha/working-environments/{workingEnvironmentId}/writing-speed": {
       "put": {
         "description": "Sets the writing speed for Cloud Volumes ONTAP.",
-        "operationId": "modifyWritingSpeed",
+        "operationId": "modifyWritingSpeed_1",
         "parameters": [
           {
             "in": "path",
@@ -34144,7 +34144,7 @@
     "/fsx/working-environments/{fileSystemId}/cifs": {
       "get": {
         "description": "Retrieves a CIFS configuration for an existing FSx system.",
-        "operationId": "cifsConfiguration_1",
+        "operationId": "cifsConfiguration_2",
         "parameters": [
           {
             "in": "path",
@@ -34191,7 +34191,7 @@
       },
       "post": {
         "description": "Sets up a new CIFS configuration for an existing FSx system.",
-        "operationId": "setupCifsConfiguration_2",
+        "operationId": "setupCifsConfiguration_4",
         "parameters": [
           {
             "in": "path",
@@ -36241,7 +36241,7 @@
     "/gcp/ha/working-environments/parse-license-file": {
       "post": {
         "description": "Parses an uploaded cloud license file.",
-        "operationId": "parseLicenseFile_1",
+        "operationId": "parseLicenseFile_2",
         "parameters": [
           {
             "in": "header",
@@ -36280,7 +36280,7 @@
     "/gcp/ha/working-environments/sync-subscription": {
       "post": {
         "description": "Manually triggers subscription synchronization for all Cloud Volumes ONTAP systems.",
-        "operationId": "syncVsaWorkingEnvironmentsSubscription_1",
+        "operationId": "syncVsaWorkingEnvironmentsSubscription_2",
         "responses": {
           "default": {
             "content": {
@@ -36297,7 +36297,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}": {
       "delete": {
         "description": "Deletes an existing Cloud Volumes ONTAP system, including all cloud resources created for the system (unless the localDelete flag is set to true).",
-        "operationId": "deleteVsaWorkingEnvironment_1",
+        "operationId": "deleteVsaWorkingEnvironment_2",
         "parameters": [
           {
             "in": "path",
@@ -36376,7 +36376,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/activate-fpolicy": {
       "put": {
         "description": "Activates the FPolicy for ransomware files.",
-        "operationId": "activateFpolicy_1",
+        "operationId": "activateFpolicy_2",
         "parameters": [
           {
             "in": "path",
@@ -36403,7 +36403,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/activate-snapshot-policy": {
       "put": {
         "description": "Activates snapshot policy assignment for all unprotected read/write volumes.",
-        "operationId": "activateSnapshotPolicy_1",
+        "operationId": "activateSnapshotPolicy_2",
         "parameters": [
           {
             "in": "path",
@@ -36430,7 +36430,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/byol-to-capacity": {
       "put": {
         "description": "Updates a bring-your-own-license (BYOL) license to a capacity-based license for an existing Cloud Volumes ONTAP system.",
-        "operationId": "byolToCapacity_1",
+        "operationId": "byolToCapacity_2",
         "parameters": [
           {
             "in": "path",
@@ -36470,7 +36470,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/change-serial": {
       "post": {
         "description": "Updates the serial number of a Cloud Volumes ONTAP system.",
-        "operationId": "changeSerialNumber_1",
+        "operationId": "changeSerialNumber_2",
         "parameters": [
           {
             "in": "path",
@@ -36506,7 +36506,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/change-tier-level": {
       "post": {
         "description": "Updates the tier level.",
-        "operationId": "changeTierLevel_1",
+        "operationId": "changeTierLevel_2",
         "parameters": [
           {
             "in": "path",
@@ -36542,7 +36542,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/cifs": {
       "get": {
         "description": "Retrieves the CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "cifsConfiguration_2",
+        "operationId": "cifsConfiguration_3",
         "parameters": [
           {
             "in": "path",
@@ -36589,7 +36589,7 @@
       },
       "post": {
         "description": "Sets up a new CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_3",
+        "operationId": "setupCifsConfiguration_5",
         "parameters": [
           {
             "in": "path",
@@ -36656,7 +36656,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/cost-and-usage": {
       "get": {
         "description": "Retrieves the system cost and usage.",
-        "operationId": "workingEnvironmentCostAndUsage_1",
+        "operationId": "workingEnvironmentCostAndUsage_2",
         "parameters": [
           {
             "in": "path",
@@ -36701,7 +36701,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/create-request-parameters": {
       "get": {
         "description": "Retrieves the action parameters used in the create request for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "createRequestParameters_1",
+        "operationId": "createRequestParameters_2",
         "parameters": [
           {
             "in": "path",
@@ -36732,7 +36732,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/delete-cifs": {
       "post": {
         "description": "Deletes the CIFS configuration of an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_4",
+        "operationId": "setupCifsConfiguration_6",
         "parameters": [
           {
             "in": "path",
@@ -36768,7 +36768,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/disable-fpolicy": {
       "put": {
         "description": "Disables the FPolicy for ransomware files.",
-        "operationId": "disableFpolicy_1",
+        "operationId": "disableFpolicy_2",
         "parameters": [
           {
             "in": "path",
@@ -36795,7 +36795,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/enable-capacity-tiering": {
       "post": {
         "description": "Enables capacity tiering.",
-        "operationId": "enableCapacityTiering_1",
+        "operationId": "enableCapacityTiering_2",
         "parameters": [
           {
             "in": "path",
@@ -36831,7 +36831,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/enable-worm": {
       "put": {
         "description": "Enables SnapLock for an existing Cloud Volumes ONTAP system.",
-        "operationId": "enableWorm_1",
+        "operationId": "enableWorm_2",
         "parameters": [
           {
             "in": "path",
@@ -36867,7 +36867,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/extra-capacity-licenses": {
       "get": {
         "description": "Retrieves extra capacity licenses for Cloud Volumes ONTAP.",
-        "operationId": "getExtraCapacityLicenses_1",
+        "operationId": "getExtraCapacityLicenses_2",
         "parameters": [
           {
             "in": "path",
@@ -36910,7 +36910,7 @@
       },
       "post": {
         "description": "Registers an extra capacity license.",
-        "operationId": "uploadExtraCapacityLicenses_1",
+        "operationId": "uploadExtraCapacityLicenses_2",
         "parameters": [
           {
             "in": "path",
@@ -36944,7 +36944,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license.",
-        "operationId": "updateExtraCapacityLicenses_1",
+        "operationId": "updateExtraCapacityLicenses_2",
         "parameters": [
           {
             "in": "path",
@@ -36980,7 +36980,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/extra-capacity-serials": {
       "delete": {
         "description": "Deletes extra capacity licenses by serial numbers.",
-        "operationId": "deleteExtraCapacityLicenses_1",
+        "operationId": "deleteExtraCapacityLicenses_2",
         "parameters": [
           {
             "in": "path",
@@ -37014,7 +37014,7 @@
       },
       "post": {
         "description": "Registers an extra capacity serial number.",
-        "operationId": "uploadExtraCapacitySerials_1",
+        "operationId": "uploadExtraCapacitySerials_2",
         "parameters": [
           {
             "in": "path",
@@ -37048,7 +37048,7 @@
       },
       "put": {
         "description": " Updates an extra capacity license serial number.",
-        "operationId": "updateExtraCapacitySerials_1",
+        "operationId": "updateExtraCapacitySerials_2",
         "parameters": [
           {
             "in": "path",
@@ -37084,7 +37084,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/fpolicy": {
       "delete": {
         "description": "Deletes the FPolicy for ransomware files.",
-        "operationId": "deleteFpolicy_1",
+        "operationId": "deleteFpolicy_2",
         "parameters": [
           {
             "in": "path",
@@ -37111,7 +37111,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/license-instance-type": {
       "get": {
         "description": "Retrieves all license types and their associated instance types for a specific Cloud Volumes ONTAP instance.",
-        "operationId": "licenseAndInstanceTypes_1",
+        "operationId": "licenseAndInstanceTypes_2",
         "parameters": [
           {
             "in": "path",
@@ -37151,7 +37151,7 @@
       },
       "put": {
         "description": "Sets the instance type of a specific Cloud Volumes ONTAP system.",
-        "operationId": "changeLicenseAndInstanceType_1",
+        "operationId": "changeLicenseAndInstanceType_2",
         "parameters": [
           {
             "in": "path",
@@ -37187,7 +37187,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/networkOptimization": {
       "put": {
         "description": "Modifies the network port broadcast domain MTU of the Cloud Volumes ONTAP system.",
-        "operationId": "changeNetworkOptimizationLevel_1",
+        "operationId": "changeNetworkOptimizationLevel_2",
         "parameters": [
           {
             "in": "path",
@@ -37223,7 +37223,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/ntp": {
       "post": {
         "description": "Sets up an NTP server.",
-        "operationId": "setupNtpServer_1",
+        "operationId": "setupNtpServer_2",
         "parameters": [
           {
             "in": "path",
@@ -37259,7 +37259,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/occm-provided-upgrade-versions": {
       "get": {
         "description": "Retrieves a list of versions to which this Cloud Volumes ONTAP system can be upgraded.",
-        "operationId": "occmProvidedCloudOntapUpgradeVersions_1",
+        "operationId": "occmProvidedCloudOntapUpgradeVersions_2",
         "parameters": [
           {
             "in": "path",
@@ -37301,7 +37301,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/offbox": {
       "put": {
         "description": "Activates an off-box configuration.",
-        "operationId": "activateOntapConfiguration_1",
+        "operationId": "activateOntapConfiguration_2",
         "parameters": [
           {
             "in": "path",
@@ -37328,7 +37328,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/ontap-available-images": {
       "get": {
         "description": "Retrieves images already installed on the Cloud Volumes ONTAP system.",
-        "operationId": "ontapAvailableImages_1",
+        "operationId": "ontapAvailableImages_2",
         "parameters": [
           {
             "in": "path",
@@ -37370,7 +37370,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/ontap-saving": {
       "get": {
         "description": "Retrieves system ONTAP savings.",
-        "operationId": "workingEnvironmentOntapSaving_1",
+        "operationId": "workingEnvironmentOntapSaving_2",
         "parameters": [
           {
             "in": "path",
@@ -37401,7 +37401,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/schedules": {
       "get": {
         "description": "Lists the start/stop schedules for Cloud Volumes ONTAP.",
-        "operationId": "getSchedules_1",
+        "operationId": "getSchedules_2",
         "parameters": [
           {
             "in": "path",
@@ -37441,7 +37441,7 @@
       },
       "put": {
         "description": "Sets schedules for Cloud Volumes ONTAP.",
-        "operationId": "setSchedules_1",
+        "operationId": "setSchedules_2",
         "parameters": [
           {
             "in": "path",
@@ -37477,7 +37477,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/set-password": {
       "put": {
         "description": "Sets the cluster password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "setPassword_1",
+        "operationId": "setPassword_2",
         "parameters": [
           {
             "in": "path",
@@ -37520,7 +37520,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/snapshot-policy": {
       "post": {
         "description": "Creates a snapshot policy.",
-        "operationId": "createSnapshotPolicy_1",
+        "operationId": "createSnapshotPolicy_2",
         "parameters": [
           {
             "in": "path",
@@ -37556,7 +37556,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/start": {
       "post": {
         "description": "Starts a specific Cloud Volumes ONTAP instance.",
-        "operationId": "startVsa_1",
+        "operationId": "startVsa_2",
         "parameters": [
           {
             "in": "path",
@@ -37583,7 +37583,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/stop": {
       "post": {
         "description": "Stops a specific Cloud Volumes ONTAP instance.",
-        "operationId": "stopVsa_1",
+        "operationId": "stopVsa_2",
         "parameters": [
           {
             "in": "path",
@@ -37618,7 +37618,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/support-registration": {
       "get": {
         "description": "Retrieves the support registration status of a Cloud Volumes ONTAP system.",
-        "operationId": "status_1",
+        "operationId": "status_2",
         "parameters": [
           {
             "in": "path",
@@ -37647,7 +37647,7 @@
       },
       "post": {
         "description": "Registers a Cloud Volumes ONTAP system with NetApp.",
-        "operationId": "registerSupport_1",
+        "operationId": "registerSupport_2",
         "parameters": [
           {
             "in": "path",
@@ -37719,7 +37719,7 @@
       },
       "put": {
         "description": "Modifies the SVM name of the Cloud Volumes ONTAP system.",
-        "operationId": "changeSvmName_1",
+        "operationId": "changeSvmName_2",
         "parameters": [
           {
             "in": "path",
@@ -37790,7 +37790,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/update-credentials": {
       "put": {
         "description": "Updates the NetApp Console password for a specific Cloud Volumes ONTAP system.",
-        "operationId": "updatePassword_1",
+        "operationId": "updatePassword_2",
         "parameters": [
           {
             "in": "path",
@@ -37826,7 +37826,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/update-eligibility": {
       "get": {
         "description": "Retrieves the eligibility support status of a Cloud Volumes ONTAP system. Valid values are NSS_NOT_VALID, NOT_REGISTERED, IPA_PROBLEM, VALID, NSS_NOT_EXISTS, LICENSE_EXPIRED.",
-        "operationId": "occmUpgradeEligibilityChecks_1",
+        "operationId": "occmUpgradeEligibilityChecks_2",
         "parameters": [
           {
             "in": "path",
@@ -37857,7 +37857,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/update-image": {
       "post": {
         "description": "Performs a complete image update operation on the single node of the specified Cloud Volumes ONTAP system.",
-        "operationId": "updateSystemImage_1",
+        "operationId": "updateSystemImage_2",
         "parameters": [
           {
             "in": "path",
@@ -37893,7 +37893,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/upload-license-file": {
       "post": {
         "description": "Uploads a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFile_1",
+        "operationId": "uploadLicenseFile_2",
         "parameters": [
           {
             "in": "path",
@@ -37936,7 +37936,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/upload-licenses": {
       "post": {
         "description": "Uploads the content of a cloud license file on the specified Cloud Volumes ONTAP system.",
-        "operationId": "uploadLicenseFileContent_1",
+        "operationId": "uploadLicenseFileContent_2",
         "parameters": [
           {
             "in": "path",
@@ -37972,7 +37972,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/user-tags": {
       "get": {
         "description": "Retrieves the editable tags for the cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "userTags_1",
+        "operationId": "userTags_2",
         "parameters": [
           {
             "in": "path",
@@ -38001,7 +38001,7 @@
       },
       "put": {
         "description": "Modifies the user tags for cloud resources in a specific Cloud Volumes ONTAP instance.",
-        "operationId": "modifyUserTags_1",
+        "operationId": "modifyUserTags_2",
         "parameters": [
           {
             "in": "path",
@@ -38037,7 +38037,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/validate-byol-to-capacity": {
       "get": {
         "description": "Validates the prerequisites for converting an existing Cloud Volumes ONTAP system.",
-        "operationId": "preValidateByolToCapacity_1",
+        "operationId": "preValidateByolToCapacity_2",
         "parameters": [
           {
             "in": "path",
@@ -38068,7 +38068,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/vscan-file-op": {
       "put": {
         "description": "Updates the default Vscan file operation profile. Profiles on existing CIFS shares will change only on writes-only mode.",
-        "operationId": "updateVscanFileOperation_1",
+        "operationId": "updateVscanFileOperation_2",
         "parameters": [
           {
             "in": "path",
@@ -38104,7 +38104,7 @@
     "/gcp/ha/working-environments/{workingEnvironmentId}/writing-speed": {
       "put": {
         "description": "Sets the writing speed for Cloud Volumes ONTAP.",
-        "operationId": "modifyWritingSpeed_1",
+        "operationId": "modifyWritingSpeed_2",
         "parameters": [
           {
             "in": "path",
@@ -44291,7 +44291,7 @@
     "/onprem/working-environments/{workingEnvironmentId}/cifs": {
       "get": {
         "description": "Retrieves CIFS configuration for an existing Cloud Volumes ONTAP system.",
-        "operationId": "cifsConfiguration_4",
+        "operationId": "cifsConfiguration_5",
         "parameters": [
           {
             "in": "path",
@@ -44461,7 +44461,7 @@
     "/onprem/working-environments/{workingEnvironmentId}/update-credentials": {
       "put": {
         "description": "Updates the NetApp Console password for an on-premises system.",
-        "operationId": "updatePassword_3",
+        "operationId": "updatePassword_4",
         "parameters": [
           {
             "in": "path",
@@ -45036,7 +45036,7 @@
     "/replication/status/{workingEnvironmentId}": {
       "get": {
         "description": "Retrieves the SnapMirror replication relationship status of a specific system.",
-        "operationId": "status_3",
+        "operationId": "status_4",
         "parameters": [
           {
             "in": "path",
@@ -48336,7 +48336,7 @@
     "/vsa/working-environments/{workingEnvironmentId}/delete-cifs": {
       "post": {
         "description": "Deletes the CIFS configuration of an existing Cloud Volumes ONTAP system.",
-        "operationId": "setupCifsConfiguration_7",
+        "operationId": "setupCifsConfiguration",
         "parameters": [
           {
             "in": "path",
