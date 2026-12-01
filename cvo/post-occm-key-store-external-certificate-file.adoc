@@ -198,7 +198,7 @@ a|
 
 |type
 |string
-|True
+|False
 a|
 
 |wildcardSubtype
@@ -227,7 +227,7 @@ InputPart
 
 |bodyAsString
 |string
-|False
+|True
 a|
 
 |contentTypeFromMessage
