@@ -140,11 +140,11 @@ There are three processes involved with error handling and processing:
 This cURL example retrieves NetApp Support Site data by using a specified account ID and NetApp Support Site key ID. +
 The NetApp Support Site data contains the NetApp Support Site ID, username, and email ID.
 
-....
-
-  curl -X GET "https://cloudmanager.cloud.netapp.com/ipa/account/<accountId>/nss-key/<nssKeyId>/nss-data
+[source,bash]
+----
+curl -X GET "https://cloudmanager.cloud.netapp.com/ipa/account/<accountId>/nss-key/<nssKeyId>/nss-data
 " -H  "accept: application/json" -H  "authorization: <user token>"
-....
+----
 
 '''
 

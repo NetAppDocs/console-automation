@@ -130,10 +130,10 @@ There are three processes involved with error handling and processing.
 
 This example retrieves the resources for a specified account.
 
-....
-
-  curl -X GET "https://cloudmanager.cloud.netapp.com/tenancy/resource?account=<account_id>" -H  "accept: application/json" -H  "authorization: <user token>"
-....
+[source,bash]
+----
+curl -X GET "https://cloudmanager.cloud.netapp.com/tenancy/resource?account=<account_id>" -H  "accept: application/json" -H  "authorization: <user token>"
+----
 
 '''
 

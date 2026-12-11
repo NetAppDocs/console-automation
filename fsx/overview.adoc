@@ -142,11 +142,11 @@ There are three processes involved with error handling and processing:
 
 This cURL example retrieves FSx working environments for a specified account ID.
 
-....
-
-  curl -X GET "https://staging.cloudmanager.cloud.netapp.com/fsx-ontap/working-environments/<accountId>"
+[source,bash]
+----
+curl -X GET "https://staging.cloudmanager.cloud.netapp.com/fsx-ontap/working-environments/<accountId>"
  -H  "accept: application/json" -H  "authorization: <user token>"
-....
+----
 
 '''
 

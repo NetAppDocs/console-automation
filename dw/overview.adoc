@@ -156,10 +156,10 @@ There are three processes involved with error handling and processing.
 
 This example retrieves all the licenses associated with a specified account.
 
-....
-
-  curl -X GET "https://api.bluexp.netapp.com/license/licenses?includeSummaryInfo=true" -H  "accept: application/json" -H  "authorization: <user token>"
-....
+[source,bash]
+----
+curl -X GET "https://api.bluexp.netapp.com/license/licenses?includeSummaryInfo=true" -H  "accept: application/json" -H  "authorization: <user token>"
+----
 
 '''
 
