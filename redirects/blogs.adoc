@@ -1,0 +1,4 @@
+---
+permalink: automate/blogs.html
+redirect: console-automation/index.html
+---

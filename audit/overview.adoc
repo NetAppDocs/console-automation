@@ -104,10 +104,10 @@ There are two processes involved with error handling and processing:
 
 This example retrieves the audit records for a specified account.
 
-....
-
-  curl -X GET "https://cloudmanager.cloud.netapp.com/audit/<account_id>" -H  "accept: application/json" -H  "authorization: <user token>"
-....
+[source,bash]
+----
+curl -X GET "https://cloudmanager.cloud.netapp.com/audit/<account_id>" -H  "accept: application/json" -H  "authorization: <user token>"
+----
 
 '''
 
